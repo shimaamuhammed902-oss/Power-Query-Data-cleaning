@@ -12,12 +12,9 @@ Project Objectives
 - Handle missing and inconsistent values.
 - Remove duplicate and invalid records.
 - Improve data consistency and accuracy.
-- Prepare a clean dataset for analysis and visualization.
-- Present the cleaning results through an interactive dashboard.
 
 Tools & Technologies
 
-- Microsoft Power BI
 - Power Query
 - Microsoft Excel
 
@@ -36,8 +33,6 @@ The project includes the following cleaning and transformation steps:
 Project Structure
 
 - "data/": Contains the original and cleaned datasets.
-- "presentation/": Includes a presentation explaining the data cleaning process, identified issues, and applied transformations.
-- "dashboard/": Contains the Power BI dashboard file.
 - "README.md": Project documentation.
 
 Before & After Comparison
@@ -52,7 +47,6 @@ Project Deliverables
 - Data Cleaning Presentation.
 - Before & After Comparison.
 - Power Query Transformation Documentation.
-- Interactive Power BI Dashboard.
 
 Conclusion
 
